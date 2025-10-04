@@ -1,0 +1,109 @@
+/* Todo.css */
+
+.todo-container {
+  width: 400px;
+  margin: 40px auto;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  background: #f8f9fa;
+  font-family: 'Poppins', sans-serif;
+}
+
+.todo-container h3 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.todo-input {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+.todo-input input {
+  width: 70%;
+  padding: 8px;
+  border: 2px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+  transition: border 0.2s ease;
+}
+
+.todo-input input:focus {
+  border-color: #007bff;
+}
+
+.todo-input button {
+  background: #007bff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  color: white;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.todo-input button:hover {
+  background: #0056b3;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  margin: 8px 0;
+  padding: 8px 12px;
+  border-radius: 6px;
+  border-left: 4px solid transparent;
+  transition: all 0.2s ease;
+}
+
+li:hover {
+  border-left: 4px solid #007bff;
+}
+
+li span {
+  flex: 1;
+  cursor: pointer;
+}
+
+li span.done {
+  text-decoration: line-through;
+  color: #777;
+}
+
+li button {
+  margin-left: 8px;
+  padding: 4px 8px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+li button:first-of-type {
+  background: #28a745;
+  color: white;
+}
+
+li button:first-of-type:hover {
+  background: #218838;
+}
+
+li button:last-of-type {
+  background: #dc3545;
+  color: white;
+}
+
+li button:last-of-type:hover {
+  background: #c82333;
+}
